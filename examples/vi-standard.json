@@ -1,0 +1,6 @@
+{
+  "palette": ["#0D3541", "#FF9955", "#FFFFFF"],
+  "fonts": ["Example Sans", "Example Mono"],
+  "min_logo_px": 96,
+  "min_clearance_px": 16
+}

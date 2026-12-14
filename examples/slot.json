@@ -1,0 +1,7 @@
+{
+  "width": 800,
+  "height": 800,
+  "formats": ["JPEG", "PNG"],
+  "max_bytes": 500000,
+  "allow_transparency": false
+}
